@@ -21,6 +21,7 @@ export const Me_Info = {
     },
   ],
   coolThings: [
+    "Setup a whitelabel backoffice for my company and partner using vite js with mode",
     "Built from scratch a complete job section on company site which able HR team to handle/create/edit jobs application with also confirmation emails",
     "Setup pipelines for each pullrequest in my company projects (easy but with a lot of value)",
     "Setup a custom and automatic backup flow to sync our CMS (storybook) with specific S3 bucket, avoiding paying much money for the same feature",
@@ -66,6 +67,32 @@ export const Experiences = [
     ],
     logoUrl:
       "/conio_logo.jpeg"
+  },
+  {
+    startDate: "October 2025",
+    endDate: "Present",
+    jobTitle: "Fullstack Developer and Founder",
+    agency: "Papirobot",
+    location: "Remote",
+    skillsTags: [
+      "AI",
+      "supabase",
+      "gemini-models",
+      "react-router"
+    ],
+    shortDescription:
+      "Give the possibility to create graduation papyrus and caricatures using the ai",
+    longDescription: `
+      - Responsible for the entire app/company. Built with supabase as backend, react-router as frontend, fabric-js as graphics engine and gemini as AI provider`,
+    projects: [
+      {
+        name: "Company Site",
+        link: "https://www.papirobot.it/",
+        description: "Frontend release",
+      },
+    ],
+    logoUrl:
+      "/logo-papirobot.webp"
   },
   {
     startDate: "January 2025",

@@ -3,7 +3,7 @@ import React, { Component } from "react";
 import "../me.scss";
 
 const image_url =
-  "https://media.licdn.com/dms/image/v2/D4D03AQETL-8cMKx_qQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1715851254740?e=1764201600&v=beta&t=GYq9bM_D8o_esxT96h8WCT7wRjUX4c9KQxbX1kHI-lo"
+  "https://media.licdn.com/dms/image/v2/D4D03AQETL-8cMKx_qQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1715851254740?e=1777507200&v=beta&t=CNg1lpFLWjmzkjf_6eI_BxByuygprnjF0FBNZ4kN8M4"
 class Me extends Component {
   render() {
     const { phone, email, linkedin, github, location } = this.props.me;
