@@ -21,7 +21,9 @@ export const Me_Info = {
     },
   ],
   coolThings: [
-    "Setup a whitelabel backoffice for my company and partner using vite js with mode",
+    "Created a small company and project that helps recent graduates to get theirs 'Papiro di laurea'",
+    "Added a chat widget on company site with Aws bedrock which takes data from site itself",
+    "Setup a white label backoffice for my company and partner using vite js with mode, when previus was a mess of branch",
     "Built from scratch a complete job section on company site which able HR team to handle/create/edit jobs application with also confirmation emails",
     "Setup pipelines for each pullrequest in my company projects (easy but with a lot of value)",
     "Setup a custom and automatic backup flow to sync our CMS (storybook) with specific S3 bucket, avoiding paying much money for the same feature",
@@ -83,7 +85,8 @@ export const Experiences = [
     shortDescription:
       "Give the possibility to create graduation papyrus and caricatures using the ai",
     longDescription: `
-      - Responsible for the entire app/company. Built with supabase as backend, react-router as frontend, fabric-js as graphics engine and gemini as AI provider`,
+      - Responsible for the entire app/company. Built with supabase as backend, react-router as frontend, fabric-js as graphics engine and gemini as AI provider. <br/> 
+      - I also learned a lot about the Italian tax system`,
     projects: [
       {
         name: "Company Site",
@@ -92,11 +95,11 @@ export const Experiences = [
       },
     ],
     logoUrl:
-      "/logo-papirobot.webp"
+      "/logo-papirobot.png"
   },
   {
     startDate: "January 2025",
-    endDate: "Present",
+    endDate: "May 2025",
     jobTitle: "Mobile Developer and Co-founder",
     agency: "Air Coach",
     location: "Remote",

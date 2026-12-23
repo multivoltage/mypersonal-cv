@@ -2,12 +2,14 @@
 
 .me--row {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   margin-bottom: 2em;
   font-weight: 500;
   align-items: center;
   font-size: 1.4em;
   margin-top: 2em;
+  margin: 2em auto;
+  width: 70%;
 
   .colum {
     flex-grow: 0;

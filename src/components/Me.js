@@ -1,16 +1,16 @@
 import React, { Component } from "react";
 // import Icon from './assets/svg/outline-date_range-24px.svg';
 import "../me.scss";
+import ImageProfile from '../face.jpeg'
+import IconLinkedin from '../icon-linkeding.png'
 
-const image_url =
-  "https://media.licdn.com/dms/image/v2/D4D03AQETL-8cMKx_qQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1715851254740?e=1777507200&v=beta&t=CNg1lpFLWjmzkjf_6eI_BxByuygprnjF0FBNZ4kN8M4"
 class Me extends Component {
   render() {
     const { phone, email, linkedin, github, location } = this.props.me;
     return (
       <div class="me--row">
         <div className="colum">
-          <img className="imageProfile" src={image_url} />
+          <img className="imageProfile" src={ImageProfile} />
         </div>
         <div className="colum">
           <span className="location">
@@ -30,7 +30,7 @@ class Me extends Component {
             </a>
           </span>
           <span className="linkedin">
-            <i className="icon-linkedin" />
+            <img src={IconLinkedin} className="icon-linkedin" />
             <a href={linkedin}>
               <span className="text">{linkedin}</span>
             </a>

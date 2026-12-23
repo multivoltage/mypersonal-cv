@@ -90,22 +90,22 @@ const Description = () => (
       what I would like to stay away from.
     </p>
     <div className="horizontal--divider" />
-    <p>
+    <div>
       I love people, I love working together and creating something out of the
       business environment.
-    </p>
+    </div>
     <div className="horizontal--divider" />
     <p>
       I am optimistic and I am going to sleep with the thought that sooner or
       later I will have a revolutionary idea (BigG stoled one from me 😄 ).
     </p>
-    <p>
-      I saw a lot of similar cv, and since I like problem solving, so I created a cv in pdf without using
+    <div>
+      I saw a lot of similar cv, and since I like problem solving, so I created (before AI...) a cv in pdf without using
       illustrator/adobe (like this).
-    </p>
+    </div>
 
-    <p>I strongly believe in cryptocurrencies. If you disagree, write me.</p>
-    <p>I do skydive as hobby.</p>
+    <div>I strongly believe in cryptocurrencies. If you disagree, write me.</div>
+    <div>I do skydive as hobby.</div>
   </section>
 );
 
